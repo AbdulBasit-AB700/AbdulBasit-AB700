@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hi there 👋  I'm Abdul Basit Chhijan
 
-<!--
-**AbdulBasit-AB700/AbdulBasit-AB700** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Software Engineering Student | Python Developer | Aspiring AI Engineer
 
-Here are some ideas to get you started:
+I'm a Software Engineering student at **Mehran University of Engineering & Technology (MUET), SZAB Campus**.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I enjoy learning new technologies, solving problems, and building practical software projects.
+
+### 👨‍💻 About Me
+
+- 🎓 Studying Software Engineering at MUET SZAB Campus.
+- 🐍 Interested in Python Development.
+- 🤖 Exploring Artificial Intelligence and Machine Learning.
+- 💡 Building practical software projects.
+- 🌱 Continuously improving my programming and problem-solving skills.
+
+### 🛠️ Technologies & Tools
+
+- **Programming:** Python, C++
+- **Libraries:** NumPy, OpenCV, MediaPipe
+- **Tools:** Git, GitHub, VS Code
+
+### 🚀 Projects
+
+- **StockEase:** Inventory Management System.
+- **Hand Gesture Mouse:** Controlling the computer mouse using hand gestures.
+- **Smart Civic Complaint System:** A software solution for managing civic complaints.
+
+### 🎯 Current Focus
+
+Building strong foundations in Python, Artificial Intelligence, Machine Learning, and Software Development.
+
+### 🤝 Let's Connect
+
+I'm interested in learning opportunities, software development internships, and collaborating on technology projects.
+
+
+
+
